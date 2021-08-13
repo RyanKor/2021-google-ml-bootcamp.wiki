@@ -39,3 +39,9 @@
     - Week 1 : Practical Aspects of Deep Learning
 
         - 편향 분산 트레이드 오프(Bias & Variance Trade-Off)
+
+        - 정규화(Regularization)
+
+        - 최적화 문제 (Optimization Problem)
+    
+    - Week 2 : Optimization Algorithms
