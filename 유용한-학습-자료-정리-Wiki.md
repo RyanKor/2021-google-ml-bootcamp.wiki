@@ -6,3 +6,8 @@
 ## 블로그 글 목록
 
 - [Covex Optimization을 진행하는 이유](http://sanghyukchun.github.io/63/)
+
+
+## 책 목록
+
+- [딥러닝을 이용한 자연어 처리 입문](https://wikidocs.net/24958)
