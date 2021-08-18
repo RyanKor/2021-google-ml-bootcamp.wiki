@@ -71,3 +71,7 @@
 - Multi-class Classification
 
 # 3. Structuring Machine Learning Projects
+
+## 3-1) Week 1 : ML Strategy (1)
+
+## 3-2) Week 2 : ML Strategy (2)
