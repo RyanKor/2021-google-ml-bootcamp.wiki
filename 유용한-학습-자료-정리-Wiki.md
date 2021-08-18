@@ -1,13 +1,13 @@
-## 참여할 수 있는 프로젝트 목록
+# 1. 참여할 수 있는 프로젝트 목록
 
 - [프로그래머스 : 머신러닝 미술 작품 분류하기](https://programmers.co.kr/skill_check_assignments/133)
 - [프로그래머스 : 머신러닝 채용 공고 추천](https://programmers.co.kr/skill_check_assignments/1)
 
-## 블로그 글 목록
+# 2. 블로그 글 목록
 
 - [Covex Optimization을 진행하는 이유](http://sanghyukchun.github.io/63/)
 
 
-## 책 목록
+# 3. 책 목록
 
 - [딥러닝을 이용한 자연어 처리 입문](https://wikidocs.net/24958)
