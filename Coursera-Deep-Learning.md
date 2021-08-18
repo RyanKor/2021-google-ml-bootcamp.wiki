@@ -1,10 +1,10 @@
-## 1. Neural Networks and Deep Learning
+# 1. Neural Networks and Deep Learning
 
-### 1-1) Week 1 : Introduction to Deep Learning
+## 1-1) Week 1 : Introduction to Deep Learning
 
 - 딥러닝 소개
 
-### 1-2) Week 2 : Neural Networks Basics
+## 1-2) Week 2 : Neural Networks Basics
 
 - Numpy 라이브러리 소개
 
@@ -14,7 +14,7 @@
 
 - 실습
 
-### 1-3) Week 3 : Shallow Neural Networks
+## 1-3) Week 3 : Shallow Neural Networks
 
 - 인공신경망 소개
 
@@ -26,7 +26,7 @@
 
 - 실습
 
-### 1-4) Week 4 : Deep Neural Networks
+## 1-4) Week 4 : Deep Neural Networks
 
 - L Layer 신경망 소개
 
@@ -34,9 +34,9 @@
 
 - Parameters vs Hyperparameters
 
-## 2. Improving Deep Neural Network : Hyperparameter Tuning, Regularization and Optimization
+# 2. Improving Deep Neural Network : Hyperparameter Tuning, Regularization and Optimization
 
-### 2-1) Week 1 : Practical Aspects of Deep Learning
+## 2-1) Week 1 : Practical Aspects of Deep Learning
 
 - 편향 분산 트레이드 오프(Bias & Variance Trade-Off)
 
@@ -44,7 +44,7 @@
 
 - 최적화 문제 (Optimization Problem)
     
-### 2-2) Week 2 : Optimization Algorithms
+## 2-2) Week 2 : Optimization Algorithms
 
 - Batch vs Mini-Batch
 
@@ -62,7 +62,7 @@
 
 - Local Optima
 
-### 2-3) Week 3 : Hyperparameter Tuning, Batch Normalization and Programming Frameworks
+## 2-3) Week 3 : Hyperparameter Tuning, Batch Normalization and Programming Frameworks
 
 - Hyperparameter Tuning
 
@@ -70,4 +70,4 @@
 
 - Multi-class Classification
 
-## 3. Structuring Machine Learning Projects
+# 3. Structuring Machine Learning Projects
