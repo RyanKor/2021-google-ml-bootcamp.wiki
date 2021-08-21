@@ -95,3 +95,14 @@
 ### 3-2-3) Learning from Multi-Tasks
 
 ### 3-2-4) End-to-End Deep Learning
+
+# 4. Convolutional Neural Network
+
+## 4-1) Week 1 : Foundations of Convolutional Neural Networks
+
+## 4-2) Week 2 : Deep Convolutional Models : Case Studies
+
+## 4-3) Week 3 : Object Detection
+
+## 4-4) Week 4 : Special Application : Face Recognition & Neural Style Transfer
+
