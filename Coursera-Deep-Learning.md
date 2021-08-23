@@ -86,9 +86,13 @@
 
 ### 3-1-3) Comparing to Human-Level Performance
 
+- [국문 번역글](https://junstar92.tistory.com/85)
+
 ## 3-2) Week 2 : ML Strategy (2)
 
 ### 3-2-1) Error Analysis
+
+- [국문 번역글](https://junstar92.tistory.com/86?category=888505)
 
 ### 3-2-2) Mismatching Training & Dev/Test Set
 
@@ -96,9 +100,13 @@
 
 ### 3-2-4) End-to-End Deep Learning
 
+- [국문 번역글](https://junstar92.tistory.com/87?category=888505)
+
 # 4. Convolutional Neural Network
 
 ## 4-1) Week 1 : Foundations of Convolutional Neural Networks
+
+- [국문 번역글](https://junstar92.tistory.com/92?category=888505)
 
 ## 4-2) Week 2 : Deep Convolutional Models : Case Studies
 
