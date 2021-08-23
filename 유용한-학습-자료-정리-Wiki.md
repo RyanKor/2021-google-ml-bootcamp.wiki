@@ -7,6 +7,7 @@
 
 - [Covex Optimization을 진행하는 이유](http://sanghyukchun.github.io/63/)
 
+- [Machine Learning Yearning 국문 번역글](http://taewan.kim/tutorial_manual/ml_yearning/)
 
 # 3. 책 목록
 
