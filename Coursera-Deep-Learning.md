@@ -106,11 +106,101 @@
 
 ## 4-1) Week 1 : Foundations of Convolutional Neural Networks
 
-- [국문 번역글](https://junstar92.tistory.com/92?category=888505)
+### 4-1-1) Computer Vision
+
+### 4-1-2) Edge Detection
+
+### 4-1-3) Padding
+
+### 4-1-4) Strided Convolution
+
+### 4-1-5) Pooling Layers
 
 ## 4-2) Week 2 : Deep Convolutional Models : Case Studies
 
+### 4-2-1) ResNet
+
+### 4-2-2) Inception Network
+
+### 4-2-3) MobileNet
+
+### 4-2-4) EfficentNet
+
 ## 4-3) Week 3 : Object Detection
 
+### 4-3-1) Object Localization
+
+### 4-3-2) Convolutional Implementation of Sliding Windows
+
+### 4-3-3) Bounding Box Predictions
+
+### 4-3-4) Intersection Over Union(IOU)
+
+### 4-3-5) Non-Max Suppression
+
+### 4-3-6) Anchor Boxes
+
+### 4-3-7) YOLO Algorithms
+
+### 4-3-8) Semantic Segmentation with U-Net
+
+### 4-3-9) Transpose Convolutions
+
+### 4-3-10) U-Net Architecture
+
 ## 4-4) Week 4 : Special Application : Face Recognition & Neural Style Transfer
+
+### 4-4-1) One Shot Learning
+
+### 4-4-2) Siamese Network
+
+### 4-4-3) Triplet Loss
+
+### 4-4-4) Face Vertification and Binary Classification
+
+### 4-4-5) What is Neural Style Transfer?
+
+### 4-4-6) What are deep ConvNets learning?
+
+### 4-4-7) Cost Function
+
+### 4-4-8) Content Cost Function
+
+### 4-4-9) Style Cost Function
+
+### 4-4-10) 1D and 3D Generalization
+
+# 5. Sequence Model
+
+## 5-1) Week 1 : Recurrent Neural Network
+
+### 5-1-1) Why Sequence Models?
+
+### 5-1-2) Recurrent Neural Network Model
+
+### 5-1-3) Backpropagation Through Time
+
+### 5-1-4) Vanishing Gradients with RNNs
+
+### 5-1-5) Gated Recurrent Unit (GRU)
+
+### 5-1-6) Long Short Term Memory (LSTM)
+
+### 5-1-7) Bidirectional RNN
+
+## 5-2) Week 2 : Natural Language Process & Work Embedding
+
+### 5-2-1) Introduction to Word Embedding
+
+### 5-2-2) Learning Word Embedding : Word2vec & GloVe
+
+## 5-3) Week 3 : Sequence Model & Attention Mechanism
+
+### 5-3-1) Various Sequence to Sequence Architecture
+
+### 5-3-2) Speech Recognition - Audio Data
+
+## 5-4) Week 4 : Transformer Network
+
+### 5-4-1) Transformers
 
