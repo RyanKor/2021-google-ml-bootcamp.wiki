@@ -10,6 +10,8 @@
 
 - [Machine Learning Yearning 국문 번역글](http://taewan.kim/tutorial_manual/ml_yearning/)
 
+- [Machine Learning System Design Pattern](https://mercari.github.io/ml-system-design-pattern/README_ko.html)
+
 # 3. 책 목록
 
 - [딥러닝을 이용한 자연어 처리 입문](https://wikidocs.net/24958)
