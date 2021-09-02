@@ -2,6 +2,7 @@
 
 - [프로그래머스 : 머신러닝 미술 작품 분류하기](https://programmers.co.kr/skill_check_assignments/133)
 - [프로그래머스 : 머신러닝 채용 공고 추천](https://programmers.co.kr/skill_check_assignments/1)
+- [Fullstack Deeplearning](https://fullstackdeeplearning.com/)
 
 # 2. 블로그 글 목록
 
